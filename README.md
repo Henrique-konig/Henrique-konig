@@ -13,7 +13,8 @@
 Sou desenvolvedor full stack em Santa Catarina, Brasil. Crio **aplicações web, sistemas internos e automações** para empresas e profissionais que precisam de algo que funcione de verdade: rápido, seguro e fácil de manter.
 
 - **Experiência:** Jovem Aprendiz em Desenvolvimento de Sistemas no Grupo Malwee (2025–2026), com integrações, automações e scripts para SAP GUI
-- **Formação:** Engenharia de Software na Estácio (2026–2029) e Técnico em Desenvolvimento de Sistemas no SENAI
+- **Formação:** Engenharia de Software na Estácio (2026–2029), Programação de Sistemas da Informação no SENAI / Malwee (2025–2026) e Técnico em Desenvolvimento de Sistemas no SENAI (2023–2025)
+- **Certificação:** Cibersegurança (2025)
 - **Idiomas:** português, inglês e espanhol
 
 <br />
