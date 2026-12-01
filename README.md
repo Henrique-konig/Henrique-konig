@@ -23,7 +23,7 @@ Sou desenvolvedor full stack em Santa Catarina, Brasil. Crio **aplicações web,
 | Projeto | O que é | Stack |
 | :-- | :-- | :-- |
 | **[Agenda Autônomo](https://github.com/Henrique-konig/Agendamento-Online)** | Agendamento online para autônomos, com lembretes, Google Agenda e Pix | Next.js · TypeScript · Prisma · PostgreSQL |
-| **[AportFy](https://github.com/Henrique-konig/AportFy)**<br />[ver online ↗](https://aportfy.vercel.app) | Finanças pessoais e de casal com carteira de investimentos em tempo real | JavaScript · Firebase · Tailwind · Chart.js |
+| **[AportFy](https://github.com/Henrique-konig/AportFy)**<br />[ver online ↗](https://aportfy.vercel.app) | Finanças pessoais e de casal com carteira de investimentos em tempo real, assistente com IA que lê notas fiscais e alertas no celular | Next.js · React · Firebase · Claude API · Tailwind · Chart.js |
 | **[Atmospherix](https://github.com/Henrique-konig/Atmosphere-Analysis-Atmospherix)**<br />[ver online ↗](https://atmosphere-analysis-atmospherix.vercel.app) | Previsão do tempo detalhada, instalável e funcional offline | Next.js · React · TypeScript · Leaflet |
 
 <br />
@@ -39,6 +39,8 @@ Sou desenvolvedor full stack em Santa Catarina, Brasil. Crio **aplicações web,
   <img src="https://img.shields.io/badge/React-131315?style=flat-square&logo=react&logoColor=d4b483" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-131315?style=flat-square&logo=nextdotjs&logoColor=d4b483" alt="Next.js" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-131315?style=flat-square&logo=tailwindcss&logoColor=d4b483" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Chart.js-131315?style=flat-square&logo=chartdotjs&logoColor=d4b483" alt="Chart.js" />
+  <img src="https://img.shields.io/badge/PWA-131315?style=flat-square&logo=pwa&logoColor=d4b483" alt="PWA" />
 </p>
 
 **Backend**
@@ -59,6 +61,12 @@ Sou desenvolvedor full stack em Santa Catarina, Brasil. Crio **aplicações web,
   <img src="https://img.shields.io/badge/Firebase-131315?style=flat-square&logo=firebase&logoColor=d4b483" alt="Firebase" />
 </p>
 
+**IA**
+<p>
+  <img src="https://img.shields.io/badge/Claude_API-131315?style=flat-square&logo=anthropic&logoColor=d4b483" alt="Claude API" />
+  <img src="https://img.shields.io/badge/Gemini-131315?style=flat-square&logo=googlegemini&logoColor=d4b483" alt="Gemini" />
+</p>
+
 **Infra e automação**
 <p>
   <img src="https://img.shields.io/badge/Git-131315?style=flat-square&logo=git&logoColor=d4b483" alt="Git" />
@@ -73,6 +81,7 @@ Sou desenvolvedor full stack em Santa Catarina, Brasil. Crio **aplicações web,
 **Qualidade**
 <p>
   <img src="https://img.shields.io/badge/Vitest-131315?style=flat-square&logo=vitest&logoColor=d4b483" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Playwright-131315?style=flat-square&logo=playwright&logoColor=d4b483" alt="Playwright" />
   <img src="https://img.shields.io/badge/ESLint-131315?style=flat-square&logo=eslint&logoColor=d4b483" alt="ESLint" />
 </p>
 
