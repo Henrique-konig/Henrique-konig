@@ -23,7 +23,7 @@ Sou desenvolvedor full stack em Santa Catarina, Brasil. Crio **aplicações web,
 
 | Projeto | O que é | Stack |
 | :-- | :-- | :-- |
-| **[Vozzo](https://github.com/Henrique-konig/Vozzo-app)** | App para aprender inglês do A1 ao C2, com revisão espaçada (FSRS) e foco nos erros de brasileiros | Next.js · TypeScript · Prisma · PostgreSQL · PWA |
+| **[Vozzo](https://github.com/Henrique-konig/Vozzo-app)**<br />[ver online ↗](https://vozzo-app.vercel.app) | App para aprender inglês do A1 ao C2, com revisão espaçada (FSRS) e foco nos erros de brasileiros | Next.js · TypeScript · Prisma · PostgreSQL · PWA |
 | **[Agenda Autônomo](https://github.com/Henrique-konig/Agendamento-Online)** | Agendamento online para autônomos, com lembretes, Google Agenda e Pix | Next.js · TypeScript · Prisma · PostgreSQL |
 | **[AportFy](https://github.com/Henrique-konig/AportFy)**<br />[ver online ↗](https://aportfy.vercel.app) | Finanças pessoais e de casal com carteira de investimentos em tempo real, assistente com IA que lê notas fiscais e alertas no celular | Next.js · React · Firebase · Claude API · Tailwind · Chart.js |
 | **[Atmospherix](https://github.com/Henrique-konig/Atmosphere-Analysis-Atmospherix)**<br />[ver online ↗](https://atmosphere-analysis-atmospherix.vercel.app) | Previsão do tempo detalhada, instalável e funcional offline | Next.js · React · TypeScript · Leaflet |
